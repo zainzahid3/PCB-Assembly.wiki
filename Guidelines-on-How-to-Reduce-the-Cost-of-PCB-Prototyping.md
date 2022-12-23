@@ -1,0 +1,15 @@
+Preparing your new electronics design for mass production and [assembled pcb](https://www.viasionpcb.com/) involves many steps and risks. I'll give some tips on how to avoid costly mistakes and minimize the time to market for your new product design.
+
+Once you've finalized your product and PCB layout, you'll want to start prototyping before committing to large-volume production. Many design software packages, such as PCB layout design software and industrial design software, have built-in simulation capabilities. Running a simulation allows you to reduce the number of design errors before the first prototype is built.
+
+If you are designing a complex product, you may want to consider a modular design where all the important functions are contained in individual modules. During your tests, you can replace modules that don't meet design constraints. Rotating individual modules will be faster and more cost-effective than rotating the entire design.
+
+Depending on the complexity of the design, you may consider manually assembling the PCB components to save cost. However, for medium to large complexities, this method is very time-consuming, especially if you want to create multiple prototypes. So it makes sense to consider a contract manufacturer for assembly.
+
+When running a small volume of production, the production setup cost will usually dominate the overall cost of the prototype. When looking for a subcontractor, it's best to choose a vendor that specializes in prototyping to keep costs down. PCB prototype manufacturers often combine circuit boards from multiple customers, effectively sharing the cost of setup among multiple customers. The downside is that you'll usually only be able to choose from several standard PCB material thicknesses and sizes.
+
+In addition to choosing a supplier with low set-up costs, choosing a company that can handle your full volume production also minimizes errors, as switching manufacturers is prone to errors because a The particular supplier interprets the data differently from the production design. This way, your design has already been translated into machine-specific data, which means little or no setup cost for your final production.
+
+Some PCB manufacturers also offer PCB design services, which is a huge advantage if you are new to designing. Also, if there are issues with your design files these vendors will be able to help you and catch issues before production.
+
+One problem with small-volume production is sourcing PCB components. Most component suppliers will charge a shipping fee and some components will have minimum order quantity requirements. Also, dealing with a small number of components is an issue in terms of surface mounting, since the components will be mounted with SMT feeders. Some manufacturers will stock standard SMT components that you can purchase from the vendor. This will save you the time of purchasing these components individually. Plus, you don't have to worry about using up leftover ingredients.
